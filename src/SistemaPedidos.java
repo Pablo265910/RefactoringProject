@@ -31,8 +31,7 @@ public class SistemaPedidos {
 
         for (int i = 0; i < p_n.size(); i++) {
             t1 = t1 + p_p.get(i);
-            System.out.println("Item " + (i + 1) + ": " + p_n.get(i) + " - " +
-                    p_p.get(i) + " EUR");
+            System.out.println("Item " + (i + 1) + ": " + p_n.get(i) + " - " + p_p.get(i) + " EUR");
         }
         // Lógica de descuento "hardcodeada"
         if (t1 > 3000) {
@@ -78,8 +77,7 @@ public class SistemaPedidos {
 
         for (int i = 0; i < p_n2.size(); i++) {
             t2 = t2 + p_p2.get(i);
-            System.out.println("Item " + (i + 1) + ": " + p_n2.get(i) + " - " +
-                    p_p2.get(i) + " EUR");
+            System.out.println("Item " + (i + 1) + ": " + p_n2.get(i) + " - " + p_p2.get(i) + " EUR");
         }
         // Lógica de descuento repetida (y si cambiamos una, la otra se queda
         // desactualizada)
