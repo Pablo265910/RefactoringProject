@@ -27,6 +27,7 @@ public class Pedido {
     public double calcularSubtotal (){
         double subtotal = 0;
 
+
         
        /*  for (int i = 0; i < listaProductos.size(); i++) {
             subtotal = subtotal + listaProductos.get(i).getPrecioProducto();
@@ -60,6 +61,12 @@ public class Pedido {
 
     public double calcularSubtotalConIVA() {
         double subtotal = calcularSubtotal();
+
+        if (aplicaDescuento()) {
+            subtotal = calcularDescuento();
+        }
+        
+
         
         subtotal = subtotal + (subtotal * IVA);
 
